@@ -1,0 +1,22 @@
+CONTA DE AGUA ABRANTES - VERSAO 1.1
+
+1. Extraia o ficheiro ZIP no computador Linux Mint.
+2. Abra a pasta extraida no Gestor de Ficheiros e clique com o botao direito num espaco vazio > Abrir no terminal.
+3. Execute: bash CRIAR_APK_LINUX_MINT.sh
+4. O script instala automaticamente as dependencias em falta e gera o ficheiro:
+   ~/Conta_de_Agua_Abrantes.apk
+5. Copie-o para o Android e abra-o para instalar.
+
+MELHORIA 1.1: as datas das leituras anterior e atual substituem os dias manuais.
+A data atual e preenchida automaticamente. Os dias de faturacao sao calculados
+pela diferenca entre as duas datas, ajustando os escaloes e custos fixos.
+
+Precisa de Internet e pode pedir a palavra-passe do Linux para instalar Java.
+Nao precisa de instalar Android Studio manualmente.
+O APK gerado e assinado com chave de desenvolvimento para uso pessoal.
+Se ja existir SDK Android, aproveita-o.
+
+ALTERNATIVA: GitHub Actions ja esta configurado. Ao colocar a pasta no GitHub,
+Actions > Gerar APK Android > Run workflow, produz um APK no artefacto final.
+
+AVISO: O quarto escalao de agua ainda e um valor provisório. Estimativa nao oficial.
